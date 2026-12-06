@@ -17,6 +17,9 @@
 
   <!-- CompTIA CySA+ -->
   <img src="https://img.shields.io/badge/CompTIA-CySA%2B-blue?logo=comptia&logoColor=white" alt="CompTIA CySA+ Badge"/>
+
+  <!-- AWS Certified Cloud Practitioner -->
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner Badge"/>
 </div>
 
 ## AWS Projects
