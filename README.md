@@ -35,6 +35,17 @@
 |Relational Database setup with Web Server| <a href = "https://github.com/madelegordi72/AWS-Relational-Databases-Web-Server.git" > Setting up RDS to be configured to Apache Web Server |
 |Implementation least of privilege users for S3 | <a href = "https://github.com/madelegordi72/AWS-S3-Least-of-Privilege-.git" > User onboarding S3 access control |
 
+## Featured Project
+
+<a href="https://github.com/madelegordi72/EARNING-SENTRY">
+  <img src="https://img.shields.io/badge/GitHub-Earnings%20Sentry-00B3A4?logo=github&logoColor=white" alt="Earnings Sentry on GitHub"/>
+</a>
+
+|Skill | Associated Project |
+|------|-------------------|
+|Top-K Algorithm Design| <a href="https://github.com/madelegordi72/EARNING-SENTRY"> Earnings Sentry: quick sort and quickselect to find the biggest earnings surprises </a> |
+|Terminal Application Design| <a href="https://github.com/madelegordi72/EARNING-SENTRY"> Menu-driven tool with quarterly views, rankings, and saved reports </a> |
+|Performance Benchmarking| <a href="https://github.com/madelegordi72/EARNING-SENTRY"> Timing and memory tests over 31 trials </a> |
 
 ## Projects 
 
