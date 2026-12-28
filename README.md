@@ -1,12 +1,12 @@
 # Hello, I'm Madeleine
 
 <a href="https://www.linkedin.com/in/madeleine-gordillo-9b0554307">
-  <img src="https://blog.waalaxy.com/wp-content/uploads/2021/01/3-1.png" alt="LinkedIn" width="100"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 | Name | Madeleine Gordillo| 
 |------|-------------------|
-| Introduction I am a rising senior at George Mason University pursing a B.A.S in Cybersecurity my portfolio highlights hands-on projects in cloud security, vulnerability assessments, AWS, Written topics, and Digital Forensics.|
+| Introduction rising senior in cybersecurity at George Mason University, building hands-on skills in SOC detection, vulnerability prioritization, and federal risk management (RMF) with Python and SQL.|
 | Hobbies | I like early mornings and going to enjoy tacos with my friends. |
 
 ## Certifications
