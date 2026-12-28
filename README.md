@@ -22,19 +22,6 @@
   <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner Badge"/>
 </div>
 
-## AWS Projects
-
-|Skill | Associated Project | 
-|------|-------------------|
-|Role-Based Access Control| <a href = "https://github.com/madelegordi72/project-1-iam-rbac.git" > Setting up EC2 with practical parameters |
-|Leverage CloudWatch Metrics and Alarms| <a href = "https://github.com/madelegordi72/CloudWatch.git" > Monitoring EC2 CPU Utilization |
-|Serving Web Server with Availability and Scalability| <a href = "https://github.com/madelegordi72/AWS-Availability-and-Scalability.git" > Automated Scaling with Load Balancers to provide Web server with Availability and Scalability |
-|Hosting Web application from Docker Image| <a href = "https://github.com/madelegordi72/Web-Application-Docker-.git" > Docker Linux machine hosting Web application |
-|Web Server Lauch inside Virtual Private Cloud| <a href = "https://github.com/madelegordi72/AWS-Web-Server-with-VPC.git" > Create a VPC then launch Web Server |
-|Backup for Instances| <a href = "https://github.com/madelegordi72/AWS-EBS-Backups-.git" > Attach EBS Volume to EC2 instance and provision snapshots |
-|Relational Database setup with Web Server| <a href = "https://github.com/madelegordi72/AWS-Relational-Databases-Web-Server.git" > Setting up RDS to be configured to Apache Web Server |
-|Implementation least of privilege users for S3 | <a href = "https://github.com/madelegordi72/AWS-S3-Least-of-Privilege-.git" > User onboarding S3 access control |
-
 ## Featured Project
 
 <a href="https://github.com/madelegordi72/EARNING-SENTRY">
@@ -62,3 +49,16 @@
 |Cybersecurity Technical and Overview Reporoting| <a href = "https://github.com/madelegordi72/Summary-of-Ubisoft-Database-Breach"> Database Breach 2025 </a> | 
 |Docker to Ansible Documenation|<a href = "https://github.com/madelegordi72/What-is-Docker-and-Ansible-to-me.git"> Docker Cloud with Automated Ansible </a>  | 
 |My Exploit Radar|<a href = "https://github.com/madelegordi72/Exploit-Radar"> AI Leveraged Vulnerability Approachecs 2026 </a> | 
+
+## AWS Projects
+
+|Skill | Associated Project | 
+|------|-------------------|
+|Role-Based Access Control| <a href = "https://github.com/madelegordi72/project-1-iam-rbac.git" > Setting up EC2 with practical parameters |
+|Leverage CloudWatch Metrics and Alarms| <a href = "https://github.com/madelegordi72/CloudWatch.git" > Monitoring EC2 CPU Utilization |
+|Serving Web Server with Availability and Scalability| <a href = "https://github.com/madelegordi72/AWS-Availability-and-Scalability.git" > Automated Scaling with Load Balancers to provide Web server with Availability and Scalability |
+|Hosting Web application from Docker Image| <a href = "https://github.com/madelegordi72/Web-Application-Docker-.git" > Docker Linux machine hosting Web application |
+|Web Server Lauch inside Virtual Private Cloud| <a href = "https://github.com/madelegordi72/AWS-Web-Server-with-VPC.git" > Create a VPC then launch Web Server |
+|Backup for Instances| <a href = "https://github.com/madelegordi72/AWS-EBS-Backups-.git" > Attach EBS Volume to EC2 instance and provision snapshots |
+|Relational Database setup with Web Server| <a href = "https://github.com/madelegordi72/AWS-Relational-Databases-Web-Server.git" > Setting up RDS to be configured to Apache Web Server |
+|Implementation least of privilege users for S3 | <a href = "https://github.com/madelegordi72/AWS-S3-Least-of-Privilege-.git" > User onboarding S3 access control |
