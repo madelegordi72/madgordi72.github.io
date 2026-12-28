@@ -61,3 +61,4 @@
 |------|-------------------|
 |Cybersecurity Technical and Overview Reporoting| <a href = "https://github.com/madelegordi72/Summary-of-Ubisoft-Database-Breach"> Database Breach 2025 </a> | 
 |Docker to Ansible Documenation|<a href = "https://github.com/madelegordi72/What-is-Docker-and-Ansible-to-me.git"> Docker Cloud with Automated Ansible </a>  | 
+|My Exploit Radar|<a href = "https://github.com/madelegordi72/Exploit-Radar"> AI Leveraged Vulnerability Approachecs 2026 </a> | 
